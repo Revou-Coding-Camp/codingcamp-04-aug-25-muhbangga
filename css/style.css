@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-light: #f5f7fa;
+  --bg-white: #ffffff;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+  --border: #e5e7eb;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.wrapper {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 100;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+  background: var(--bg-white);
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-size: 14px;
+  color: var(--text-dark);
+  margin-top: 5px;
+}
+
+input[type="text"],
+input[type="date"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  background: white;
+  color: var(--text-dark);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+  outline: none;
+  border: 1px solid var(--primary);
+  box-shadow: 0 0 6px rgba(79, 70, 229, 0.3);
+}
+
+button {
+  padding: 12px;
+  font-size: 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button[onclick="addTask()"] {
+  background: var(--primary);
+  color: white;
+}
+button[onclick="addTask()"]:hover {
+  background: var(--primary-hover);
+}
+
+button[onclick="deleteAllTasks()"] {
+  background: var(--danger);
+  color: white;
+}
+button[onclick="deleteAllTasks()"]:hover {
+  background: var(--danger-hover);
+}
+
+button[onclick="filterTasks()"] {
+  background: var(--text-light);
+  color: white;
+}
+button[onclick="filterTasks()"]:hover {
+  background: #4b5563;
+}
+
+ul {
+  list-style: none;
+  margin-top: 10px;
+  padding: 0;
+}
+li {
+  background: var(--bg-light);
+  color: var(--text-dark);
+  padding: 12px;
+  margin-bottom: 6px;
+  border-left: 4px solid var(--primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+li:hover {
+  background: #e5e7eb;
+}
+
+li button {
+  background: var(--danger);
+  color: white;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+li button:hover {
+  background: var(--danger-hover);
+}
+
+footer {
+  margin-top: 15px;
+  text-align: center;
+  padding: 12px;
+  color: var(--text-light);
+  font-size: 12px;
+  border-radius: 8px;
+}
